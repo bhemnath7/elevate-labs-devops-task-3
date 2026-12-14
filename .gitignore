@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.tfvars
+*.tfvars.json
+secrets/
+secrets.*
